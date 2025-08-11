@@ -176,7 +176,7 @@ class Relay {
      * @param callable $typeResolver
      * @return array
      */
-    public static function nodeDefinitions(callable $idFetcher, callable $typeResolver = null) {
+    public static function nodeDefinitions(callable $idFetcher, ?callable $typeResolver = null) {
         return Node::nodeDefinitions($idFetcher, $typeResolver);
     }
 
@@ -213,7 +213,7 @@ class Relay {
      * @param callable|null $idFetcher
      * @return array
      */
-    public static function globalIdField($typeName = null, callable $idFetcher = null) {
+    public static function globalIdField($typeName = null, ?callable $idFetcher = null) {
         return Node::globalIdField($typeName, $idFetcher);
     }
 }
