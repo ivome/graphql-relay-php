@@ -28,7 +28,7 @@ class Node {
      * @param callable $typeResolver
      * @return array
      */
-    public static function nodeDefinitions(callable $idFetcher, callable $typeResolver = null) {
+    public static function nodeDefinitions(callable $idFetcher, ?callable $typeResolver = null) {
         $nodeInterface = new InterfaceType([
             'name' => 'Node',
             'description' => 'An object with an ID',
@@ -100,7 +100,7 @@ class Node {
      * @param callable|null $idFetcher
      * @return array
      */
-    public static function globalIdField($typeName = null, callable $idFetcher = null) {
+    public static function globalIdField($typeName = null, ?callable $idFetcher = null) {
         return [
             'name' => 'id',
             'description' => 'The ID of an object',
